@@ -746,47 +746,6 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
                             (avy-goto-char-timer-face :foreground "#68c7a1" :underline t)
                             )
 
-                           (doom-dracula
-                            ;; (dracula-bg      "#0C0E0D" "unspecified-bg" "unspecified-bg") ; official background
-                            ;; in ~/.emacs.d/elpa/29.1/develop/dracula-theme-20231013.821/dracula-theme.el:169
-
-                            ;; ((bg         '("#0C0E0D" "#262626" "black"        ))
-                            ;; /home/michael.conrads/.emacs.d/elpa/29.1/develop/doom-themes-20231208.2011/doom-dracula-theme.el
-
-
-                            ;; (region :background "#44475a" :distant-foreground "#c6c6c1")
-                            ;; (default :background "#0C0E0D")
-
-                            ;; (org-block-begin-line :foreground "#474c5e" :underline "#595f75" :overline nil :background "#0C0E0D" :extend t)
-                            ;; (org-block-end-line :foreground "#474c5e" :overline "#595f75" :underline nil :background "#0C0E0D" :extend t)
-
-                            ;; (avy-goto-char-timer-face :foreground "medium spring green" :underline t)
-
-
-                            ;; (ediff-current-diff-A :background "#222244"  :extend t)
-                            ;; (ediff-fine-diff-A :background "#09537b"  :extend t)
-
-                            ;; (org-todo :background nil :weight normal)
-                            ;; (org-link :foreground "#aaf0ae" :weight normal)
-
-                            ;; (font-lock-preprocessor-face :foreground "#8be9fd")
-                            ;; (font-lock-function-name-face :foreground "#aaf0ae")
-                            ;; (link :foreground "#aaf0ae")
-                            ;; (web-mode-html-tag-face :foreground "#98F586")
-                            ;; (font-lock-constant-face :foreground "#98F586")
-                            ;; ;; (font-lock-type-face :foreground "#A8DFD0")
-                            ;; (font-lock-type-face :foreground "#8be9fd")
-                            ;; (font-lock-variable-name-face :foreground "#D4C4A7")
-                            ;; ;; (font-lock-keyword-face :foreground "#C07E94")
-
-                            ;; (org-level-1 :foreground "LightGray")
-                            ;; (org-level-2 :foreground "LightGray")
-                            ;; (org-level-3 :foreground "LightGray")
-                            ;; (org-level-4 :foreground "LightGray")
-                            ;; (org-level-5 :foreground "LightGray")
-
-
-                            )
                            (modus-vivendi
                             (org-block-begin-line :foreground "#474c5e" :underline "#595f75" :overline nil :background "#000000" :extend t)
                             (org-block-end-line :foreground "#474c5e" :overline "#595f75" :underline nil :background "#000000" :extend t)
@@ -800,42 +759,19 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
 
                            (doom-monokai-pro
                             (region :background "#111")
-                            ;; (helm-ff-directory :foreground nil :inherit dired-directory)
                             (treemacs-directory-face :foreground nil :inherit dired-directory)
                             (evil-ex-lazy-highlight :foreground "#131313" :background "#ded090")
-
-                            (ediff-current-diff-A :background "#663333")
-                            (ediff-fine-diff-A  :background "#885555")
-
-                            (ediff-current-diff-B :background "#295229")
-                            (ediff-fine-diff-B :background "#3e633e" :underline t)
-
-                            (ediff-current-diff-C :background "#333366")
-                            (ediff-fine-diff-C :background "#555588")
                             )
 
                            (doom-monokai-machine
                             (region :background "#111")
-                            ;; (helm-ff-directory :foreground nil :inherit dired-directory)
                             (treemacs-directory-face :foreground nil :inherit dired-directory)
                             (evil-ex-lazy-highlight :foreground "#131313" :background "#ded090")
-
-                            (ediff-current-diff-A :background "#663333")
-                            (ediff-fine-diff-A  :background "#885555")
-
-                            (ediff-current-diff-B :background "#295229")
-                            (ediff-fine-diff-B :background "#3e633e")
-                            ;; (helm-selection :background "#005f8e")
-
-                            (ediff-current-diff-C :background "#333366")
-                            (ediff-fine-diff-C :background "#555588")
 
                             (magit-header-line :foreground "#273136")
 
                             (org-block-begin-line :foreground "DimGray" :background "#273136" :overline nil :underline "#595f75" :extend t)
                             (org-block-end-line :foreground "DimGray" :background "#273136" :overline "#595f75" :underline nil :extend t)
-                            ;; (org-block-begin-line :foreground "#474c5e" :background "#273136" :overline nil :underline "#595f75" :extend t)
-                            ;; (org-block-end-line :foreground "#474c5e" :background "#273136" :overline "#595f75" :underline nil :extend t)
                             (default :background "#0f1315")
                             )
 
@@ -847,14 +783,6 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
 
                             (term-color-blue :inherit ansi-color-blue :foreground "deep sky blue")
 
-                            (ediff-current-diff-A :background "#663333")
-                            (ediff-fine-diff-A  :background "#885555")
-
-                            (ediff-current-diff-B :background "#295229")
-                            (ediff-fine-diff-B :background "#3e633e")
-
-                            (ediff-current-diff-C :background "#333366")
-                            (ediff-fine-diff-C :background "#555588")
                             (org-imminent-deadline :foreground "#FF4500")
                             (highlight-doxygen-code-block :background unspecified)
                             (highlight-doxygen-comment :background unspecified)
@@ -865,33 +793,9 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
                             )
 
                            (doom-vibrant
-
                             (org-block-begin-line :foreground "#474c5e" :underline "#595f75" :extend t)
                             (org-block-end-line :foreground "#474c5e" :overline "#595f75" :underline nil :extend t)
-
-                            (ediff-odd-diff-A :foreground unspecified :background "#3C435E")
-                            (ediff-even-diff-A :foreground unspecified :background "#3C435E")
-
-                            (ediff-current-diff-A :foreground unspecified :bold nil :background "#473454")
-                            (ediff-current-diff-B :foreground unspecified :bold nil :background "#28403e")
-                            (ediff-current-diff-C :foreground unspecified :bold nil  :background "#3a452a")
-
-                            (ediff-fine-diff-A :foreground unspecified :bold nil :background "#7835a3")
-                            (ediff-fine-diff-B :foreground unspecified :bold nil  :background "#295b54")
-                            (ediff-fine-diff-C :foreground unspecified :bold nil  :background "#5b6946")
-
                             )
-
-                           (doom-spacegrey
-                            (ediff-current-diff-A :background ,current-diff-col)
-                            (ediff-current-diff-B :background ,current-diff-col)
-                            (ediff-current-diff-C :background ,current-diff-col)
-
-                            (ediff-fine-diff-A :background ,fine-diff-col)
-                            (ediff-fine-diff-B :background ,fine-diff-col)
-                            (ediff-fine-diff-C :background ,fine-diff-col)
-                            )
-
                            )
 
    custom-file (concat mc/dot-dir "custom.el"))
