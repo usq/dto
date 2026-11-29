@@ -185,6 +185,7 @@ This function should only modify configuration layer settings."
    ;; `:location' property: '(your-package :location "~/path/to/your-package/")
    ;; Also include the dependencies as they will not be resolved automatically.
    dotspacemacs-additional-packages '(
+                                      (doom-themes :location (recipe :fetcher file :path "/Users/michaelconrads/dto/emacs/doom-themes"))
                                       nix-ts-mode
                                       async
                                       helm
@@ -351,7 +352,7 @@ It should only modify the values of Spacemacs settings."
    ;; Press `SPC T n' to cycle to the next theme in the list (works great
    ;; with 2 themes variants, one dark and one light)
    dotspacemacs-themes '(
-                         (doom-palenight :location (recipe :fetcher file :path "~/dto/emacs/doom-themes"))
+                         doom-palenight
                          doom-vibrant
                          doom-dracula
                          sanityinc-tomorrow-night
@@ -732,6 +733,8 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
 
   ;; Prevent macOS BSD tar from adding AppleDouble ._ entries to Quelpa packages.
   (setenv "COPYFILE_DISABLE" "1")
+  (add-to-list 'custom-theme-load-path
+               "/Users/michaelconrads/dto/emacs/doom-themes/themes")
 
   (setq
    ;; lsp-clangd-version "14.0.0"
@@ -844,7 +847,6 @@ This function is called at the very end of Spacemacs startup, after layer
 configuration.
 Put your configuration code here, except for variables that should be set
 before packages are loaded."
-
 
   (add-to-list 'treesit-language-source-alist
                '(nix "https://github.com/nix-community/tree-sitter-nix"))
