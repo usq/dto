@@ -21,6 +21,8 @@
           eza
           emacs31
           process-compose
+          dust
+          ncdu
         ];
 
         # Necessary for using flakes on this system.
