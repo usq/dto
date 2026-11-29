@@ -892,26 +892,7 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
                             (ediff-fine-diff-C :background ,fine-diff-col)
                             )
 
-                           (doom-palenight
-
-                            (org-block-begin-line :foreground "#595f75" :background "#292D3E")
-                            (org-block-end-line :foreground "#595f75" :background "#292D3E")
-
-                            (highlight-doxygen-comment :background unspecified)
-
-
-                            (ediff-odd-diff-A :foreground "#e4e4e4" :background "#3C435E")
-                            (ediff-even-diff-A :foreground "#e4e4e4" :background "#3C435E")
-
-                            (ediff-current-diff-A :bold nil :background "#473454")
-                            (ediff-current-diff-B :bold nil :background "#28403e")
-                            (ediff-current-diff-C :bold nil  :background "#3a452a")
-
-                            (ediff-fine-diff-A :bold nil :background "#7835a3")
-                            (ediff-fine-diff-B :bold nil  :background "#295b54")
-                            (ediff-fine-diff-C :bold nil  :background "#5b6946")
-
-                            ))
+                           )
 
    custom-file (concat mc/dot-dir "custom.el"))
 
