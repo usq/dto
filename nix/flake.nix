@@ -58,6 +58,7 @@
             home.file.".tmux.conf".source = dtoFile "tmux/.tmux.conf";
             home.file.".spacemacs".source = dtoFile "emacs/.spacemacs";
             home.file.".vimrc".source = dtoFile "vim/.vimrc";
+            home.file.".zshrc".source = dtoFile "zsh/.zshrc";
           };
       };
     in
