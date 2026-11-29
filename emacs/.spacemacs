@@ -71,6 +71,9 @@ This function should only modify configuration layer settings."
      json
      docker
      multiple-cursors
+
+     (codex)
+
      (unicode-fonts :variables
                     unicode-fonts-enable-ligatures t)
      emacs-lisp
