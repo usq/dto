@@ -199,10 +199,7 @@ This function should only modify configuration layer settings."
                                       mixed-pitch
                                       rfc-mode
                                       json-navigator
-                                      bazel
                                       memoize ;; used in mc-sort
-                                      python-insert-docstring
-                                      bazel
                                       highlight-doxygen
                                       )
 
@@ -354,10 +351,10 @@ It should only modify the values of Spacemacs settings."
    ;; Press `SPC T n' to cycle to the next theme in the list (works great
    ;; with 2 themes variants, one dark and one light)
    dotspacemacs-themes '(
+                         (doom-palenight :location (recipe :fetcher file :path "~/dto/emacs/doom-themes"))
                          doom-vibrant
                          doom-dracula
                          sanityinc-tomorrow-night
-                         doom-palenight
                          atom-one-dark
                          spacemacs-light
 
