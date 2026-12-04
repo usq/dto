@@ -23,6 +23,8 @@
           process-compose
           dust
           ncdu
+          kind
+          openssh
         ];
 
         # Necessary for using flakes on this system.
