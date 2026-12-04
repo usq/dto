@@ -8,11 +8,9 @@
 
 (defconst user-home-directory (expand-file-name "~/"))
 (defconst MIMAS-NAME "mimas")
-(defconst JUPITER-NAME "jupiter")
 (defconst RHEA-NAME "rhea")
 (defconst RHEA-CLANGD-LOCATION "/opt/homebrew/opt/llvm/bin/clangd")
 (defconst MIMAS-CLANGD-LOCATION (concat user-home-directory "dev/clangd/bin/clangd"))
-(defconst JUPITER-CLANGD-LOCATION "clangd")
 (defconst DROPBOX-LOCATION "~/Library/CloudStorage/Dropbox/")
 
 (defconst is-osx (string-contains-p "darwin" (symbol-name system-type)))
@@ -26,7 +24,6 @@
 
 (defconst is-mimas (string-contains-p MIMAS-NAME (downcase (get-host-name))))
 (defconst is-rhea (string-contains-p RHEA-NAME (downcase (get-host-name))))
-(defconst is-jupiter (string-contains-p JUPITER-NAME (downcase (get-host-name))))
 
 (defconst mc/dot-dir "~/dot/")
 (defvar mc/monospaced-font "Iosevka Nerd Font Mono")
@@ -34,7 +31,6 @@
 (defvar mc/monospaced-size (if is-rhea 14.0 13.0))
 (defvar mc/clangd-bin-location (cond
                                 (is-rhea RHEA-CLANGD-LOCATION)
-                                (is-jupiter JUPITER-CLANGD-LOCATION)
                                 (t MIMAS-CLANGD-LOCATION)))
 
 (defun dotspacemacs/layers ()
