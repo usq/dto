@@ -63,7 +63,10 @@ This function should only modify configuration layer settings."
 
    ;; List of configuration layers to load.
    dotspacemacs-configuration-layers
-   '(rust
+   '(
+     (rust :variables
+           rustic-rustfmt-args '("--edition" "2024")
+           )
      json
      docker
      multiple-cursors
@@ -155,7 +158,6 @@ This function should only modify configuration layer settings."
           org-todo-keywords '(
                               (sequence "STARTED(s)" "TODO(t)" "WAITING(w@/!)" "SOMEDAY(.)" "|" "DONE(x)" "CANCELLED(c)")
                               (sequence "LEARN" "TRY" "|" "COMPLETE(x)"))
-          org-babel-header-args:C++ '((:flags . "-std=c++17"))
           org-babel-python-command "python3"
           org-enable-appear-support t
           org-enable-org-brain-support t
@@ -165,6 +167,7 @@ This function should only modify configuration layer settings."
           org-startup-folded 'content
           org-want-todo-bindings t
           org-agenda-skip-scheduled-if-done t
+          org-enable-modern-support t
           )
 
      spacemacs-org
@@ -181,6 +184,7 @@ This function should only modify configuration layer settings."
    ;; `:location' property: '(your-package :location "~/path/to/your-package/")
    ;; Also include the dependencies as they will not be resolved automatically.
    dotspacemacs-additional-packages '(
+                                      direnv
                                       (doom-themes :location (recipe :fetcher file :path "/Users/michaelconrads/dto/emacs/doom-themes"))
                                       nix-ts-mode
                                       async
