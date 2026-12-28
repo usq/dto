@@ -5,7 +5,7 @@
 # Path to your oh-my-zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
 export PATH=$PATH:$HOME/dev/tools/bin
-export PATH=$PATH:$HOME/.local/bin:$HOME/.docker/bin:$HOME/.cargo/bin
+export PATH=$PATH:$HOME/.local/bin:$HOME/.docker/bin:$HOME/.cargo/bin:$REX_BIN_DIR
 export PAGER=moor
 
 # Set name of the theme to load --- if set to "random", it will
