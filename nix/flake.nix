@@ -15,7 +15,6 @@
         # List packages installed in system profile. To search by name, run:
         # $ nix-env -qaP | grep wget
         environment.systemPackages = with pkgs; [
-          neovim
           tmux
           ghostty-bin
           eza
@@ -50,20 +49,7 @@
         home-manager.useGlobalPkgs = true;
         home-manager.backupFileExtension = "hm-bak";
 
-        home-manager.users.michaelconrads = { config, ... }:
-          let
-            dtoFile = relativePath:
-              config.lib.file.mkOutOfStoreSymlink
-                "${config.home.homeDirectory}/dto/${relativePath}";
-          in
-          {
-            home.stateVersion = "26.11";
-
-            home.file.".tmux.conf".source = dtoFile "tmux/.tmux.conf";
-            home.file.".spacemacs".source = dtoFile "emacs/.spacemacs";
-            home.file.".vimrc".source = dtoFile "vim/.vimrc";
-            home.file.".zshrc".source = dtoFile "zsh/.zshrc";
-          };
+        home-manager.users.michaelconrads = import ./home.nix;
       };
     in
     {
