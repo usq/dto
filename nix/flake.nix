@@ -25,6 +25,8 @@
           ncdu
           kind
           openssh
+          gh
+          direnv
         ];
 
         # Necessary for using flakes on this system.
