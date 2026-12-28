@@ -83,6 +83,16 @@ plugins=(git docker git-extras history tmux fasd zsh-syntax-highlighting zsh-aut
 export EDITOR=vim
 source $ZSH/oh-my-zsh.sh
 
+# Keep vi editing mode; Starship renders the matching insert/normal prompt.
+bindkey -v
+export KEYTIMEOUT=1
+bindkey '^P' up-history
+bindkey '^N' down-history
+bindkey '^?' backward-delete-char
+bindkey '^h' backward-delete-char
+bindkey '^w' backward-kill-word
+bindkey '^r' history-incremental-search-backward
+
 
 # Checks if a passed file exists and sources it
 #
@@ -95,7 +105,6 @@ function __source_if_found()
 files=(
     ~/dot/usq/alias/al.sh
     ~/dot/usq/functions/fn.sh
-    ~/dot/usq/msc/msc.sh # initializes pure prompt
     ~/.fzf.zsh
     /usr/share/doc/fzf/examples/key-bindings.zsh
     /usr/share/doc/fzf/examples/completion.zsh
@@ -230,3 +239,17 @@ bindkey -M vicmd 'q' edit-command-line
 export PATH="$HOME/.local/bin:/Users/michaelconrads/.emacs.d/bin:$PATH"
 export EDITOR=nvim
 export VISUAL=nvim
+
+eval "$(starship init zsh)"
+
+# Keep the block/beam cursor feedback from the old Pure setup.
+autoload -Uz add-zle-hook-widget
+function _set_vi_cursor_shape() {
+    if [[ $KEYMAP == vicmd ]]; then
+        printf '\e[1 q'
+    else
+        printf '\e[5 q'
+    fi
+}
+add-zle-hook-widget zle-keymap-select _set_vi_cursor_shape
+add-zle-hook-widget zle-line-init _set_vi_cursor_shape
