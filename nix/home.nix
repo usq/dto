@@ -60,6 +60,8 @@
         style = "blue";
         truncation_length = 0;
         truncate_to_repo = false;
+        before_repo_root_style = "blue";
+        repo_root_style = "red";
       };
 
       git_branch = {
