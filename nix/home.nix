@@ -32,6 +32,7 @@
     "$HOME/.docker/bin"
     "$HOME/.cargo/bin"
     "$HOME/.emacs.d/bin"
+    "/opt/homebrew/bin"
     "/opt/homebrew/opt/openjdk/bin"
   ];
 
