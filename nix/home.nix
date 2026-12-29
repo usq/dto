@@ -10,6 +10,7 @@
     btop
     tree
     rsync
+    dysk
   ];
 
   # Home Manager adds this path to the user's shell PATH.
