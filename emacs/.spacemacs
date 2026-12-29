@@ -68,6 +68,7 @@ This function should only modify configuration layer settings."
            rustic-rustfmt-args '("--edition" "2024")
            )
      json
+     nixos
      docker
      multiple-cursors
 
