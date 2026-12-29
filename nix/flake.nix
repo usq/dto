@@ -7,9 +7,10 @@
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
+    rex.url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
   };
 
-  outputs = inputs@{ self, nix-darwin, nixpkgs, home-manager }:
+  outputs = inputs@{ self, nix-darwin, nixpkgs, home-manager, rex }:
     let
       configuration = { pkgs, ... }: {
         # List packages installed in system profile. To search by name, run:
@@ -49,7 +50,12 @@
         home-manager.useGlobalPkgs = true;
         home-manager.backupFileExtension = "hm-bak";
 
-        home-manager.users.michaelconrads = import ./home.nix;
+        home-manager.users.michaelconrads = {
+          imports = [
+            ./home.nix
+            rex.homeManagerModules.default
+          ];
+        };
       };
     in
     {
