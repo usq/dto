@@ -13,22 +13,6 @@
   outputs = inputs@{ self, nix-darwin, nixpkgs, home-manager, rex }:
     let
       configuration = { pkgs, ... }: {
-        # List packages installed in system profile. To search by name, run:
-        # $ nix-env -qaP | grep wget
-        environment.systemPackages = with pkgs; [
-          tmux
-          ghostty-bin
-          eza
-          emacs31
-          process-compose
-          dust
-          ncdu
-          kind
-          openssh
-          gh
-          direnv
-        ];
-
         # Necessary for using flakes on this system.
         nix.settings.experimental-features = "nix-command flakes";
 

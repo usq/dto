@@ -3,14 +3,26 @@
   home.stateVersion = "26.11";
 
   home.packages = with pkgs; [
-    ripgrep
-    fd
     bat
-    jq
     btop
-    tree
-    rsync
+    direnv
     dysk
+    dust
+    emacs31
+    eza
+    fd
+    ghostty-bin
+    gh
+    jq
+    kind
+    ncdu
+    openssh
+    process-compose
+    ripgrep
+    rsync
+    tmux
+    tree
+    plantuml
   ];
 
   # Home Manager adds this path to the user's shell PATH.
