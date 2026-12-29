@@ -33,6 +33,9 @@
   programs.neovim = {
     enable = true;
     defaultEditor = true;
+    initLua = ''
+      vim.cmd("source " .. vim.fn.fnameescape(vim.fn.expand("~/dto/vim/.vimrc")))
+    '';
   };
 
   programs.rex.enable = true;
