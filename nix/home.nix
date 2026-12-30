@@ -52,6 +52,46 @@
     '';
   };
 
+  programs.git = {
+    enable = true;
+    settings = {
+      include.path = "~/dot/delta-themes.gitconfig";
+
+      core.pager = "delta";
+      interactive.diffFilter = "delta --color-only";
+
+      delta = {
+        navigate = true;
+        dark = true;
+        line-numbers = true;
+        side-by-side = true;
+      };
+
+      alias = {
+        st = "status --short --branch";
+        co = "checkout";
+        sw = "switch";
+        br = "branch";
+        cm = "commit";
+        amend = "commit --amend --no-edit";
+        lg = "log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative --decorate --all";
+        lf = "log --oneline --decorate --graph --abbrev-commit --compact-summary";
+      };
+
+      user = {
+        name = "Michael Conrads";
+        email = "michaelconrads@me.com";
+      };
+
+      commit.verbose = true;
+      diff.algorithm = "histogram";
+      merge.conflictstyle = "zdiff3";
+      pull.rebase = true;
+      rebase.autostash = true;
+      push.autosetupremote = true;
+    };
+  };
+
   programs.rex.enable = true;
   programs.rex.sshGuard = false;
 
