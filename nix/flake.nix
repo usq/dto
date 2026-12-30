@@ -31,6 +31,8 @@
           home = "/Users/michaelconrads";
         };
 
+        security.pam.services.sudo_local.touchIdAuth = true;
+
         home-manager.useGlobalPkgs = true;
         home-manager.backupFileExtension = "hm-bak";
 
